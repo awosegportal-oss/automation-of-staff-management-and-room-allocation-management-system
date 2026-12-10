@@ -1,0 +1,47 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+For the installation of the application on a local server, the following steps were followed:
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Install a supported PHP environment, Apache/Nginx and MySQL.
+Place the Laravel application on the web-server application directory.
+Install XAMPP on a local system, and create the MySQL database and database user.
+Configure mail services on email notifications are enabled. Install and configure the TLS certificate  the production URL
+Configure the application environment variables on database connection and application URL. Open the XAMPP control panel, start and run Apache, MySQL, and FileZilla
+Go to C: drive, open htdocs; right-click on the folder name, and select Open on terminal
+Go to Command Prompt (CMD), type PHP artisan serve to run the server locally
+In your browser, type the following address on the URL: http://127.0.0.1:8000
+The login page opens; then enter the username and password and access the module
+Navigate through the module on staff registration, room registration and allocation.
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+For the hosted application on the VPS, the following steps are to be followed
+Install an up-to-date web browser, e.g Mozilla Firefox, Google Chrome or Microsoft Edge. Open any browser and type the URL of the deployed system
+Type https://meslaccomodation.dahstack.com/login
+The login page opens; then enter the username and password created by Admin and click on Login
+In case you do not remember your password, click on Forgot your password
+Enter valid email and email password reset link is enabled
+After successful login, the system module is opened, navigate through the module on staff registration, room registration and allocation.
+For admin to profile staff, select user tab, then click on Register Staff
+Register staff module is opened, fill all the required fields, and click on register to profile staff
+For user to request on accommodation or room allocation, login with your valid credential, 
+Click on My Request tab, then select New Request, and fill all the required fields and click on submit button
+After request on accommodation is submit, admin login to review the application
+If room request is okay with line with approved policy, Admin approves or reject
+If approves, the user receives email notification and board
+After successful staff, user logsin to check outin line with the requested days
+Admin login to validate the check-out button. 
+To raise complaints, click on New Complaint tab, and fill all the fields on complaint-related matters. 
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ADMINISTRATOR GUIDE
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Step 1 - Login: Open the SAMS URL, enter the administrator username/email and password, and select Login.
+Step 2 – Manage Staff: Open Staff Management, select Add Staff, complete the staff details and submit. Search and edit existing records where authorized.
+Step 3 – Register Accommodation: Open Accommodation, create the facility/location, then add rooms and specify their category and status.
+Step 4 – Review Requests: Open Accommodation Requests, review the staff details, purpose and dates, and approve or reject the request according to applicable organizational rules.
+Step 5 – Allocate Room: For an approved request, select an available room. Confirm the allocation only after the system validates that the room is available and the staff member does not already have an unauthorized active allocation.
+Step 6 – Monitor Occupancy: Use the occupancy screen to view occupied, vacant, reserved and maintenance rooms. Record checkin and check-out promptly.
+Step 7 – Manage Complaints: Open Maintenance Requests, review the complaint category and priority, assign or update the status and close the request after resolution.
+Step 8 – Generate Reports: Open Reports, choose the report type and applicable filters, review the result and export where required. 
+Authorized users can generate occupancy, allocation, vacancy and user activity reports. Reports WILL be filtered by location, date, facility or other available criteria where required. 
+
+End
