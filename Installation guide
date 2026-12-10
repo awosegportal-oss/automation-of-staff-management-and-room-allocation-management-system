@@ -16,7 +16,9 @@ Navigate through the module on staff registration, room registration and allocat
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 For the hosted application on the VPS, the following steps are to be followed
 Install an up-to-date web browser, e.g Mozilla Firefox, Google Chrome or Microsoft Edge. Open any browser and type the URL of the deployed system
-Type https://meslaccomodation.dahstack.com/login
+Type https://meslaccomodation.dahstack.com/login or click this
+# Staff Accommodation and Room Allocation Management System (SAMS)
+**[Click here to access SAMS Login Page](https://meslaccomodation.dahstack.com/login)**
 The login page opens; then enter the username and password created by Admin and click on Login
 In case you do not remember your password, click on Forgot your password
 Enter valid email and email password reset link is enabled
