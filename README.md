@@ -1,62 +1,275 @@
-# Automation of Staff Management and Room Allocation Management System
-
+# automation-of-staff-accommodation-and-room-allocation-management-system
 Automation of staff management and room allocation management system. A case study of Kainji and Jebba Hydro Power Plant.
+This is the readme file PHASE 1 – Project Setup
 
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+Tasks:
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+* Create Laravel project.
+* Configure environment.
+* Install Breeze.
+* Configure database.
+* Install Spatie Permission.
+* Install Activity Log package.
+* Configure queues.
 
-## About Laravel
+Deliverables:
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+* Authentication working.
+* Roles seeded.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+⸻
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+PHASE 2 – Database Design
 
-## Learning Laravel
+Tables:
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+users
+staff
+departments
+buildings
+rooms
+accommodation_requests
+allocations
+complaints
+notifications
+activity_logs
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+⸻
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+users
 
-## Agentic Development
+Fields:
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+* id
+* name
+* email
+* password
+* role
+* timestamps
 
-```bash
-composer require laravel/boost --dev
+⸻
 
-php artisan boost:install
-```
+staff
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+Fields:
 
-## Contributing
+* id
+* user_id
+* staff_number
+* department_id
+* designation
+* employment_status
+* gender
+* phone
+* location
+* timestamps
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+⸻
 
-## Code of Conduct
+departments
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Fields:
 
-## Security Vulnerabilities
+* id
+* name
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+⸻
 
-## License
+buildings
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Fields:
+
+* id
+* name
+* location
+
+⸻
+
+rooms
+
+Fields:
+
+* id
+* building_id
+* room_number
+* floor
+* room_type
+* capacity
+* occupancy
+* status
+
+Statuses:
+
+* Available
+* Occupied
+* Reserved
+* Maintenance
+
+⸻
+
+accommodation_requests
+
+Fields:
+
+* id
+* staff_id
+* preferred_location
+* reason
+* check_in_date
+* check_out_date
+* purpose
+* status
+* reviewed_by
+* reviewed_at
+* remarks
+* timestamps
+
+Statuses:
+
+* Pending
+* Approved
+* Rejected
+* Allocated
+
+⸻
+
+allocations
+
+Fields:
+
+* id
+* staff_id
+* room_id
+* request_id
+* allocation_date
+* end_date
+* allocated_by
+* status
+* timestamps
+
+Statuses:
+
+* Active
+* Transferred
+* Completed
+
+⸻
+
+complaints
+
+Fields:
+
+* id
+* staff_id
+* location
+* priority
+* category
+* complaint
+* status
+* resolved_at
+* resolved_by
+
+Priority:
+
+* Low
+* Medium
+* High
+
+Status:
+
+* Open
+* In Progress
+* Resolved
+
+⸻
+
+PHASE 3 – Staff Module
+
+Features:
+
+* Register staff.
+* Edit staff details.
+* Search staff.
+* View staff profile.
+* Activate/deactivate staff.
+
+Acceptance Criteria:
+
+* Staff can be created.
+* Staff records searchable.
+
+⸻
+
+PHASE 4 – Room Management Module
+
+Features:
+
+* Create rooms.
+* Edit rooms.
+* Delete rooms.
+* View room occupancy.
+* Filter rooms.
+
+Validation Rules:
+
+* Room number unique per building.
+* Capacity must be greater than zero.
+
+Acceptance Criteria:
+
+* Rooms accurately track occupancy.
+
+⸻
+
+PHASE 5 – Accommodation Request Module
+
+Workflow:
+
+Staff Login
+↓
+
+Submit Request
+↓
+
+System Validates Request
+↓
+
+Request Status = Pending
+↓
+
+Accommodation Manager Reviews
+↓
+
+Approve / Reject
+↓
+
+Notify Staff
+
+Validation:
+
+* Staff must not have active allocation.
+* Check-in date required.
+* Check-out date required.
+
+Acceptance Criteria:
+
+* Requests tracked successfully.
+
+⸻
+
+PHASE 6 – Room Allocation Engine
+
+Allocation Algorithm:
+
+1. Receive approved request.
+2. Retrieve available rooms.
+3. Filter by:
+    * location
+    * room type
+    * availability.
+4. Select room with free capacity.
+5. Create allocation record.
+6. Increment room occupancy.
+7. Update request status.
+8. Notify staff.
+9. Log activity.
