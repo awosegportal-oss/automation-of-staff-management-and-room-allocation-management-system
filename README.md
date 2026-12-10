@@ -273,3 +273,24 @@ Allocation Algorithm:
 7. Update request status.
 8. Notify staff.
 9. Log activity.
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+# Staff Accommodation and Room Allocation Management System (SAMS)
+
+## Live Application
+
+Access the SAMS application using the link below:
+
+**[Click here to access SAMS Login Page](https://meslaccomodation.dahstack.com/login)**
+
+## Project Description
+
+SAMS is a web-based application designed to automate staff accommodation requests, room allocation, occupancy tracking and accommodation record management.
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- GitHub for version control
