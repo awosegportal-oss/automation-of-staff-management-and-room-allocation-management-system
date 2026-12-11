@@ -1,4 +1,27 @@
-# automation-of-staff-accommodation-and-room-allocation-management-system
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+# Staff Accommodation and Room Allocation Management System (SAMS)
+MAINSTREAM ENERGY SOLUTIONS LIMITED, KAINJI / JEBBA HYDRO POWER PLANT
+
+## Live Application
+
+Access the SAMS application using the link below:
+
+**[Click here to access SAMS Login Page](https://meslaccomodation.dahstack.com/login)**
+
+## Project Description
+
+SAMS is a web-based application designed to automate staff accommodation requests, room allocation, occupancy tracking and accommodation record management.
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- GitHub for version control
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+  # automation-of-staff-accommodation-and-room-allocation-management-system
 Automation of staff management and room allocation management system. A case study of Kainji and Jebba Hydro Power Plant.
 This is the readme file PHASE 1 – Project Setup
 
@@ -273,24 +296,3 @@ Allocation Algorithm:
 7. Update request status.
 8. Notify staff.
 9. Log activity.
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-# Staff Accommodation and Room Allocation Management System (SAMS)
-
-## Live Application
-
-Access the SAMS application using the link below:
-
-**[Click here to access SAMS Login Page](https://meslaccomodation.dahstack.com/login)**
-
-## Project Description
-
-SAMS is a web-based application designed to automate staff accommodation requests, room allocation, occupancy tracking and accommodation record management.
-
-## Technologies Used
-
-- HTML
-- CSS
-- JavaScript
-- PHP
-- MySQL
-- GitHub for version control
